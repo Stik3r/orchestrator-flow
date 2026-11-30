@@ -1,0 +1,9 @@
+{
+  "delegation": {
+    "enabled": false
+  },
+  "modelSelection": {
+    "enabled": false,
+    "profiles": {}
+  }
+}
