@@ -5,5 +5,9 @@
   "modelSelection": {
     "enabled": false,
     "profiles": {}
+  },
+  "planReview": {
+    "enabled": false,
+    "maxRounds": 2
   }
 }
