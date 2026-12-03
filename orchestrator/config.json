@@ -9,5 +9,12 @@
   "planReview": {
     "enabled": false,
     "maxRounds": 2
+  },
+  "subscriptionLimits": {
+    "enabled": false,
+    "maxUsedPercentByWindowMinutes": {
+      "300": 50,
+      "10080": 30
+    }
   }
 }
